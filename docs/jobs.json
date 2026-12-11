@@ -255,7 +255,7 @@
    "open": false
   }
  ],
- "updated": "2026-12-10T05:16+00:00",
+ "updated": "2026-12-11T07:19+00:00",
  "manual": [
   {
    "name": "General Atomics (GA-ASI)",
@@ -293,7 +293,7 @@
   },
   {
    "board": "Cubic",
-   "status": "FAILED (workday): HTTPError: 404 Client Error: Not Found for url: https://cubic.wd1.myworkdayjobs.com/wday/cxs/cubic/Cubic_Careers/jobs"
+   "status": "FAILED (workday): HTTPError: 429 Client Error: Too Many Requests for url: https://cubic.wd1.myworkdayjobs.com/wday/cxs/cubic/Cubic_Careers/jobs"
   },
   {
    "board": "General Atomics (GA-ASI)",
